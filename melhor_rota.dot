@@ -1,0 +1,36 @@
+graph PCV {
+  graph [layout=neato, overlap=false, labelloc=t, label="Melhor custo total: 291.00", fontsize=20];
+  node [shape=circle, style=filled, fillcolor=lightblue];
+  1;
+  2;
+  3;
+  4;
+  8;
+  9;
+  10;
+  12;
+  13;
+  14;
+  1 -- 2 [label="20.00", color=gray, penwidth=1];
+  1 -- 8 [label="29.00", color=gray, penwidth=1];
+  1 -- 12 [label="29.00", color=red, penwidth=3];
+  1 -- 13 [label="37.00", color=red, penwidth=3];
+  2 -- 3 [label="25.00", color=gray, penwidth=1];
+  2 -- 8 [label="28.00", color=red, penwidth=3];
+  2 -- 12 [label="39.00", color=red, penwidth=3];
+  3 -- 4 [label="25.00", color=red, penwidth=3];
+  3 -- 8 [label="30.00", color=red, penwidth=3];
+  3 -- 13 [label="54.00", color=gray, penwidth=1];
+  4 -- 9 [label="23.00", color=red, penwidth=3];
+  4 -- 10 [label="33.00", color=gray, penwidth=1];
+  4 -- 14 [label="56.00", color=gray, penwidth=1];
+  8 -- 12 [label="25.00", color=gray, penwidth=1];
+  8 -- 13 [label="22.00", color=gray, penwidth=1];
+  9 -- 10 [label="26.00", color=red, penwidth=3];
+  9 -- 13 [label="34.00", color=gray, penwidth=1];
+  9 -- 14 [label="32.00", color=gray, penwidth=1];
+  10 -- 14 [label="30.00", color=red, penwidth=3];
+  12 -- 13 [label="27.00", color=gray, penwidth=1];
+  13 -- 14 [label="24.00", color=red, penwidth=3];
+  1 [fillcolor=gold];
+}
